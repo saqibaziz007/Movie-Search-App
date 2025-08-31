@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Movie Search App</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <div class="logo"><img src="./assets/logo.png" alt="logo"></div>
+      <p>Search any Movies You want</p>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="search-container">
+      <div class="search-box">
+        <input type="text" id="search-input" placeholder="Search for a movie...">
+        <button id="search-btn"><i class="fas fa-search"></i></button>
+      </div>
+    </div>
+
+    <div class="filters" id="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="movie">Movies</button>
+      <button class="filter-btn" data-filter="series">TV Series</button>
+      <button class="filter-btn" data-filter="game">Games</button>
+    </div>
+
+    <div class="loading" id="loading">
+      <i class="fas fa-spinner fa-spin"></i>
+      <p>Searching movies...</p>
+    </div>
+
+    <div class="movies-grid" id="movies-grid"></div>
+  </div>
+
+  <footer>
+    <div class="container"><p>Movie Search App &copy; 2023 | Powered by OMDb API</p></div>
+  </footer>
+
+  <script src="./main.js"></script>
+</body>
+</html>
